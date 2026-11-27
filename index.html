@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>بحث عن لغة CSS</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f1f5f9;
+            color: #334155;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(to left, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        nav {
+            background: #172554;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #1d4ed8;
+            border-right: 4px solid #2563eb;
+            padding-right: 10px;
+        }
+
+        h3 {
+            color: #1e40af;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-right: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #eff6ff;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            margin: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #172554;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 20px;
+        }
+
+        #welcome {
+            color: #1d4ed8;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 5px;
+        }
+
+        .dark {
+            background: #1e293b;
+            color: white;
+        }
+
+        .dark section {
+            background: #334155;
+            color: white;
+        }
+
+        .dark h2,
+        .dark h3 {
+            color: #93c5fd;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>بحث عن لغة CSS</h1>
+    <p>لغة تنسيق صفحات الويب وتصميمها</p>
+</header>
+
+<nav>
+    <a href="#introduction">المقدمة</a>
+    <a href="#definition">تعريف CSS</a>
+    <a href="#uses">الاستخدامات</a>
+    <a href="#types">الأنواع</a>
+    <a href="#advantages">المميزات</a>
+    <a href="#challenges">التحديات</a>
+    <a href="#conclusion">الخاتمة</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<div class="buttons">
+    <button onclick="welcomeMessage()">رسالة ترحيب</button>
+    <button onclick="changeBackground()">تغيير الخلفية</button>
+    <button onclick="toggleSection()">إظهار وإخفاء البحث</button>
+</div>
+
+<p id="welcome"></p>
+
+<div class="container" id="research">
+
+<section id="introduction">
+    <h2>المقدمة</h2>
+
+    <p>
+        أصبحت مواقع الإنترنت جزءاً أساسياً من حياتنا اليومية،
+        حيث نستخدمها في التعليم والعمل والتواصل والحصول على المعلومات.
+        ولكي تظهر هذه المواقع بشكل منظم وجذاب، نحتاج إلى استخدام
+        لغات تساعد في تصميم صفحات الويب وتنسيقها، ومن أهم هذه اللغات
+        لغة CSS.
+    </p>
+</section>
+
+<section id="definition">
+    <h2>تعريف لغة CSS</h2>
+
+    <p>
+        CSS هي اختصار لكلمة Cascading Style Sheets،
+        وهي لغة تستخدم لتنسيق صفحات الويب والتحكم في شكل العناصر
+        الموجودة داخل صفحة HTML.
+    </p>
+
+    <p>
+        تساعد CSS في تحديد الألوان والخطوط والأحجام والخلفيات
+        والمسافات بين العناصر، كما تسمح بإنشاء تصميمات مناسبة
+        لمختلف أحجام الشاشات.
+    </p>
+
+    <h3>أهمية لغة CSS</h3>
+
+    <ul>
+        <li>تحسين شكل صفحات الويب وجعلها أكثر جاذبية.</li>
+        <li>تنظيم المحتوى وتسهيل قراءته.</li>
+        <li>توفير الوقت عند تعديل تصميم الموقع.</li>
+        <li>إنشاء صفحات مناسبة للهواتف وأجهزة الكمبيوتر.</li>
+    </ul>
+</section>
+
+<section id="uses">
+    <h2>استخدامات لغة CSS</h2>
+
+    <p>
+        تستخدم CSS في العديد من الأمور المتعلقة بتصميم المواقع،
+        ومن أهم استخداماتها:
+    </p>
+
+    <ul>
+        <li>تغيير ألوان النصوص والخلفيات.</li>
+        <li>تحديد حجم ونوع الخطوط.</li>
+        <li>تنظيم أماكن الصور والعناصر داخل الصفحة.</li>
+        <li>إضافة الحدود والظلال للعناصر.</li>
+        <li>إنشاء القوائم والأزرار بشكل منظم.</li>
+        <li>تصميم صفحات متجاوبة مع أحجام الشاشات المختلفة.</li>
+    </ul>
+</section>
+
+<section id="types">
+    <h2>أنواع استخدام CSS</h2>
+
+    <h3>1- Inline CSS</h3>
+
+    <p>
+        يتم كتابة التنسيق داخل العنصر نفسه باستخدام الخاصية style،
+        ويستخدم هذا النوع عند الحاجة إلى تنسيق عنصر معين.
+    </p>
+
+    <h3>2- Internal CSS</h3>
+
+    <p>
+        يتم كتابة أكواد التنسيق داخل وسم style الموجود في قسم head،
+        ويستخدم غالباً عند تنسيق صفحة واحدة.
+    </p>
+
+    <h3>3- External CSS</h3>
+
+    <p>
+        يتم وضع أكواد التنسيق في ملف مستقل بامتداد CSS،
+        ثم يتم ربطه بصفحة HTML، وتعتبر هذه الطريقة مناسبة للمواقع
+        التي تحتوي على أكثر من صفحة.
+    </p>
+</section>
+
+<section id="advantages">
+    <h2>دور CSS في تحسين تصميم المواقع</h2>
+
+    <ul>
+        <li>تحسين الجاذبية البصرية للمواقع.</li>
+        <li>فصل المحتوى عن التصميم.</li>
+        <li>إنشاء تصميم متجاوب يناسب الهواتف وأجهزة الكمبيوتر.</li>
+        <li>تنظيم العناصر باستخدام Flexbox وCSS Grid.</li>
+        <li>إضافة التأثيرات الحركية والانتقالات.</li>
+        <li>تحسين تجربة المستخدم وسهولة التصفح.</li>
+    </ul>
+
+    <h3>جدول مقارنة بين طرق استخدام CSS</h3>
+
+    <table>
+        <tr>
+            <th>طريقة التنسيق</th>
+            <th>مكان كتابة الكود</th>
+            <th>الميزة الأساسية</th>
+        </tr>
+
+        <tr>
+            <td>Inline CSS</td>
+            <td>داخل الوسم نفسه</td>
+            <td>تنسيق عنصر محدد</td>
+        </tr>
+
+        <tr>
+            <td>Internal CSS</td>
+            <td>داخل وسم style في head</td>
+            <td>تنسيق صفحة واحدة</td>
+        </tr>
+
+        <tr>
+            <td>External CSS</td>
+            <td>في ملف مستقل</td>
+            <td>سهولة التعديل والصيانة</td>
+        </tr>
+    </table>
+</section>
+
+<section id="challenges">
+    <h2>التحديات التي تواجه استخدام CSS</h2>
+
+    <p>
+        على الرغم من أهمية لغة CSS في تصميم المواقع، فإن هناك بعض
+        التحديات التي قد تواجه المطورين، ومنها:
+    </p>
+
+    <ul>
+        <li>الحاجة إلى تنظيم أكواد التنسيق لتسهيل صيانتها.</li>
+        <li>تجنب تكرار الأكواد غير المستخدمة.</li>
+        <li>ضمان ظهور التصميم بشكل مناسب على مختلف الأجهزة.</li>
+        <li>الحاجة إلى ضغط الملفات لتحسين سرعة تحميل الصفحة.</li>
+        <li>استخدام التأثيرات الحركية باعتدال.</li>
+    </ul>
+</section>
+
+<section id="conclusion">
+    <h2>الخاتمة والنتائج</h2>
+
+    <p>
+        خلص البحث إلى أن لغة CSS أصبحت ركيزة أساسية في تصميم المواقع
+        وتحسين تجربة المستخدم.
+    </p>
+
+    <p>
+        كما أن استخدام تقنيات مثل Flexbox وCSS Grid والتصميم المتجاوب
+        يساعد على إنشاء صفحات ويب جذابة ومنظمة وسهلة الاستخدام.
+    </p>
+</section>
+
+<section id="references">
+    <h2>المراجع والمصادر</h2>
+
+    <ul>
+        <li>HTML and CSS: Design and Build Websites - Jon Duckett.</li>
+        <li>CSS: The Definitive Guide - Eric A. Meyer.</li>
+        <li>W3Schools - CSS Tutorial.</li>
+        <li>MDN Web Docs - CSS.</li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <p>إعداد الطالبة: ريم محمد عبد الفتاح سليمان عبد الحافظ</p>
+    <p>الرقم الجامعي: 2500607</p>
+    <p>تحت إشراف: د. مها زغلول</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script>
+function welcomeMessage() {
+    alert("أهلاً بك في موقع بحث لغة CSS");
+}
+
+function changeBackground() {
+    document.body.classList.toggle("dark");
+}
+
+function toggleSection() {
+    var research = document.getElementById("research");
+
+    if (research.style.display === "none") {
+        research.style.display = "block";
+    } else {
+        research.style.display = "none";
+    }
+}
+</script>
+
+</body>
+                       </html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>بحث عن لغة CSS</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f1f5f9;
+            color: #334155;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(to left, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        nav {
+            background: #172554;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #1d4ed8;
+            border-right: 4px solid #2563eb;
+            padding-right: 10px;
+        }
+
+        h3 {
+            color: #1e40af;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-right: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #eff6ff;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            margin: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #172554;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 20px;
+        }
+
+        #welcome {
+            color: #1d4ed8;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 5px;
+        }
+
+        .dark {
+            background: #1e293b;
+            color: white;
+        }
+
+        .dark section {
+            background: #334155;
+            color: white;
+        }
+
+        .dark h2,
+        .dark h3 {
+            color: #93c5fd;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>بحث عن لغة CSS</h1>
+    <p>لغة تنسيق صفحات الويب وتصميمها</p>
+</header>
+
+<nav>
+    <a href="#introduction">المقدمة</a>
+    <a href="#definition">تعريف CSS</a>
+    <a href="#uses">الاستخدامات</a>
+    <a href="#types">الأنواع</a>
+    <a href="#advantages">المميزات</a>
+    <a href="#challenges">التحديات</a>
+    <a href="#conclusion">الخاتمة</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<div class="buttons">
+    <button onclick="welcomeMessage()">رسالة ترحيب</button>
+    <button onclick="changeBackground()">تغيير الخلفية</button>
+    <button onclick="toggleSection()">إظهار وإخفاء البحث</button>
+</div>
+
+<p id="welcome"></p>
+
+<div class="container" id="research">
+
+<section id="introduction">
+    <h2>المقدمة</h2>
+
+    <p>
+        أصبحت مواقع الإنترنت جزءاً أساسياً من حياتنا اليومية،
+        حيث نستخدمها في التعليم والعمل والتواصل والحصول على المعلومات.
+        ولكي تظهر هذه المواقع بشكل منظم وجذاب، نحتاج إلى استخدام
+        لغات تساعد في تصميم صفحات الويب وتنسيقها، ومن أهم هذه اللغات
+        لغة CSS.
+    </p>
+</section>
+
+<section id="definition">
+    <h2>تعريف لغة CSS</h2>
+
+    <p>
+        CSS هي اختصار لكلمة Cascading Style Sheets،
+        وهي لغة تستخدم لتنسيق صفحات الويب والتحكم في شكل العناصر
+        الموجودة داخل صفحة HTML.
+    </p>
+
+    <p>
+        تساعد CSS في تحديد الألوان والخطوط والأحجام والخلفيات
+        والمسافات بين العناصر، كما تسمح بإنشاء تصميمات مناسبة
+        لمختلف أحجام الشاشات.
+    </p>
+
+    <h3>أهمية لغة CSS</h3>
+
+    <ul>
+        <li>تحسين شكل صفحات الويب وجعلها أكثر جاذبية.</li>
+        <li>تنظيم المحتوى وتسهيل قراءته.</li>
+        <li>توفير الوقت عند تعديل تصميم الموقع.</li>
+        <li>إنشاء صفحات مناسبة للهواتف وأجهزة الكمبيوتر.</li>
+    </ul>
+</section>
+
+<section id="uses">
+    <h2>استخدامات لغة CSS</h2>
+
+    <p>
+        تستخدم CSS في العديد من الأمور المتعلقة بتصميم المواقع،
+        ومن أهم استخداماتها:
+    </p>
+
+    <ul>
+        <li>تغيير ألوان النصوص والخلفيات.</li>
+        <li>تحديد حجم ونوع الخطوط.</li>
+        <li>تنظيم أماكن الصور والعناصر داخل الصفحة.</li>
+        <li>إضافة الحدود والظلال للعناصر.</li>
+        <li>إنشاء القوائم والأزرار بشكل منظم.</li>
+        <li>تصميم صفحات متجاوبة مع أحجام الشاشات المختلفة.</li>
+    </ul>
+</section>
+
+<section id="types">
+    <h2>أنواع استخدام CSS</h2>
+
+    <h3>1- Inline CSS</h3>
+
+    <p>
+        يتم كتابة التنسيق داخل العنصر نفسه باستخدام الخاصية style،
+        ويستخدم هذا النوع عند الحاجة إلى تنسيق عنصر معين.
+    </p>
+
+    <h3>2- Internal CSS</h3>
+
+    <p>
+        يتم كتابة أكواد التنسيق داخل وسم style الموجود في قسم head،
+        ويستخدم غالباً عند تنسيق صفحة واحدة.
+    </p>
+
+    <h3>3- External CSS</h3>
+
+    <p>
+        يتم وضع أكواد التنسيق في ملف مستقل بامتداد CSS،
+        ثم يتم ربطه بصفحة HTML، وتعتبر هذه الطريقة مناسبة للمواقع
+        التي تحتوي على أكثر من صفحة.
+    </p>
+</section>
+
+<section id="advantages">
+    <h2>دور CSS في تحسين تصميم المواقع</h2>
+
+    <ul>
+        <li>تحسين الجاذبية البصرية للمواقع.</li>
+        <li>فصل المحتوى عن التصميم.</li>
+        <li>إنشاء تصميم متجاوب يناسب الهواتف وأجهزة الكمبيوتر.</li>
+        <li>تنظيم العناصر باستخدام Flexbox وCSS Grid.</li>
+        <li>إضافة التأثيرات الحركية والانتقالات.</li>
+        <li>تحسين تجربة المستخدم وسهولة التصفح.</li>
+    </ul>
+
+    <h3>جدول مقارنة بين طرق استخدام CSS</h3>
+
+    <table>
+        <tr>
+            <th>طريقة التنسيق</th>
+            <th>مكان كتابة الكود</th>
+            <th>الميزة الأساسية</th>
+        </tr>
+
+        <tr>
+            <td>Inline CSS</td>
+            <td>داخل الوسم نفسه</td>
+            <td>تنسيق عنصر محدد</td>
+        </tr>
+
+        <tr>
+            <td>Internal CSS</td>
+            <td>داخل وسم style في head</td>
+            <td>تنسيق صفحة واحدة</td>
+        </tr>
+
+        <tr>
+            <td>External CSS</td>
+            <td>في ملف مستقل</td>
+            <td>سهولة التعديل والصيانة</td>
+        </tr>
+    </table>
+</section>
+
+<section id="challenges">
+    <h2>التحديات التي تواجه استخدام CSS</h2>
+
+    <p>
+        على الرغم من أهمية لغة CSS في تصميم المواقع، فإن هناك بعض
+        التحديات التي قد تواجه المطورين، ومنها:
+    </p>
+
+    <ul>
+        <li>الحاجة إلى تنظيم أكواد التنسيق لتسهيل صيانتها.</li>
+        <li>تجنب تكرار الأكواد غير المستخدمة.</li>
+        <li>ضمان ظهور التصميم بشكل مناسب على مختلف الأجهزة.</li>
+        <li>الحاجة إلى ضغط الملفات لتحسين سرعة تحميل الصفحة.</li>
+        <li>استخدام التأثيرات الحركية باعتدال.</li>
+    </ul>
+</section>
+
+<section id="conclusion">
+    <h2>الخاتمة والنتائج</h2>
+
+    <p>
+        خلص البحث إلى أن لغة CSS أصبحت ركيزة أساسية في تصميم المواقع
+        وتحسين تجربة المستخدم.
+    </p>
+
+    <p>
+        كما أن استخدام تقنيات مثل Flexbox وCSS Grid والتصميم المتجاوب
+        يساعد على إنشاء صفحات ويب جذابة ومنظمة وسهلة الاستخدام.
+    </p>
+</section>
+
+<section id="references">
+    <h2>المراجع والمصادر</h2>
+
+    <ul>
+        <li>HTML and CSS: Design and Build Websites - Jon Duckett.</li>
+        <li>CSS: The Definitive Guide - Eric A. Meyer.</li>
+        <li>W3Schools - CSS Tutorial.</li>
+        <li>MDN Web Docs - CSS.</li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <p>إعداد الطالبة: ريم محمد عبد الفتاح سليمان عبد الحافظ</p>
+    <p>الرقم الجامعي: 2500607</p>
+    <p>تحت إشراف: د. مها زغلول</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script>
+function welcomeMessage() {
+    alert("أهلاً بك في موقع بحث لغة CSS");
+}
+
+function changeBackground() {
+    document.body.classList.toggle("dark");
+}
+
+function toggleSection() {
+    var research = document.getElementById("research");
+
+    if (research.style.display === "none") {
+        research.style.display = "block";
+    } else {
+        research.style.display = "none";
+    }
+}
+</script>
+
+</body>
+  </html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>بحث عن لغة CSS</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f1f5f9;
+            color: #334155;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(to left, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        nav {
+            background: #172554;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #1d4ed8;
+            border-right: 4px solid #2563eb;
+            padding-right: 10px;
+        }
+
+        h3 {
+            color: #1e40af;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-right: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #eff6ff;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            margin: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #172554;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 20px;
+        }
+
+        #welcome {
+            color: #1d4ed8;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            text-align: center;
+            margin: 5px;
+        }
+
+        .dark {
+            background: #1e293b;
+            color: white;
+        }
+
+        .dark section {
+            background: #334155;
+            color: white;
+        }
+
+        .dark h2,
+        .dark h3 {
+            color: #93c5fd;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>بحث عن لغة CSS</h1>
+    <p>لغة تنسيق صفحات الويب وتصميمها</p>
+</header>
+
+<nav>
+    <a href="#introduction">المقدمة</a>
+    <a href="#definition">تعريف CSS</a>
+    <a href="#uses">الاستخدامات</a>
+    <a href="#types">الأنواع</a>
+    <a href="#advantages">المميزات</a>
+    <a href="#challenges">التحديات</a>
+    <a href="#conclusion">الخاتمة</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<div class="buttons">
+    <button onclick="welcomeMessage()">رسالة ترحيب</button>
+    <button onclick="changeBackground()">تغيير الخلفية</button>
+    <button onclick="toggleSection()">إظهار وإخفاء البحث</button>
+</div>
+
+<p id="welcome"></p>
+
+<div class="container" id="research">
+
+<section id="introduction">
+    <h2>المقدمة</h2>
+
+    <p>
+        أصبحت مواقع الإنترنت جزءاً أساسياً من حياتنا اليومية،
+        حيث نستخدمها في التعليم والعمل والتواصل والحصول على المعلومات.
+        ولكي تظهر هذه المواقع بشكل منظم وجذاب، نحتاج إلى استخدام
+        لغات تساعد في تصميم صفحات الويب وتنسيقها، ومن أهم هذه اللغات
+        لغة CSS.
+    </p>
+</section>
+
+<section id="definition">
+    <h2>تعريف لغة CSS</h2>
+
+    <p>
+        CSS هي اختصار لكلمة Cascading Style Sheets،
+        وهي لغة تستخدم لتنسيق صفحات الويب والتحكم في شكل العناصر
+        الموجودة داخل صفحة HTML.
+    </p>
+
+    <p>
+        تساعد CSS في تحديد الألوان والخطوط والأحجام والخلفيات
+        والمسافات بين العناصر، كما تسمح بإنشاء تصميمات مناسبة
+        لمختلف أحجام الشاشات.
+    </p>
+
+    <h3>أهمية لغة CSS</h3>
+
+    <ul>
+        <li>تحسين شكل صفحات الويب وجعلها أكثر جاذبية.</li>
+        <li>تنظيم المحتوى وتسهيل قراءته.</li>
+        <li>توفير الوقت عند تعديل تصميم الموقع.</li>
+        <li>إنشاء صفحات مناسبة للهواتف وأجهزة الكمبيوتر.</li>
+    </ul>
+</section>
+
+<section id="uses">
+    <h2>استخدامات لغة CSS</h2>
+
+    <p>
+        تستخدم CSS في العديد من الأمور المتعلقة بتصميم المواقع،
+        ومن أهم استخداماتها:
+    </p>
+
+    <ul>
+        <li>تغيير ألوان النصوص والخلفيات.</li>
+        <li>تحديد حجم ونوع الخطوط.</li>
+        <li>تنظيم أماكن الصور والعناصر داخل الصفحة.</li>
+        <li>إضافة الحدود والظلال للعناصر.</li>
+        <li>إنشاء القوائم والأزرار بشكل منظم.</li>
+        <li>تصميم صفحات متجاوبة مع أحجام الشاشات المختلفة.</li>
+    </ul>
+</section>
+
+<section id="types">
+    <h2>أنواع استخدام CSS</h2>
+
+    <h3>1- Inline CSS</h3>
+
+    <p>
+        يتم كتابة التنسيق داخل العنصر نفسه باستخدام الخاصية style،
+        ويستخدم هذا النوع عند الحاجة إلى تنسيق عنصر معين.
+    </p>
+
+    <h3>2- Internal CSS</h3>
+
+    <p>
+        يتم كتابة أكواد التنسيق داخل وسم style الموجود في قسم head،
+        ويستخدم غالباً عند تنسيق صفحة واحدة.
+    </p>
+
+    <h3>3- External CSS</h3>
+
+    <p>
+        يتم وضع أكواد التنسيق في ملف مستقل بامتداد CSS،
+        ثم يتم ربطه بصفحة HTML، وتعتبر هذه الطريقة مناسبة للمواقع
+        التي تحتوي على أكثر من صفحة.
+    </p>
+</section>
+
+<section id="advantages">
+    <h2>دور CSS في تحسين تصميم المواقع</h2>
+
+    <ul>
+        <li>تحسين الجاذبية البصرية للمواقع.</li>
+        <li>فصل المحتوى عن التصميم.</li>
+        <li>إنشاء تصميم متجاوب يناسب الهواتف وأجهزة الكمبيوتر.</li>
+        <li>تنظيم العناصر باستخدام Flexbox وCSS Grid.</li>
+        <li>إضافة التأثيرات الحركية والانتقالات.</li>
+        <li>تحسين تجربة المستخدم وسهولة التصفح.</li>
+    </ul>
+
+    <h3>جدول مقارنة بين طرق استخدام CSS</h3>
+
+    <table>
+        <tr>
+            <th>طريقة التنسيق</th>
+            <th>مكان كتابة الكود</th>
+            <th>الميزة الأساسية</th>
+        </tr>
+
+        <tr>
+            <td>Inline CSS</td>
+            <td>داخل الوسم نفسه</td>
+            <td>تنسيق عنصر محدد</td>
+        </tr>
+
+        <tr>
+            <td>Internal CSS</td>
+            <td>داخل وسم style في head</td>
+            <td>تنسيق صفحة واحدة</td>
+        </tr>
+
+        <tr>
+            <td>External CSS</td>
+            <td>في ملف مستقل</td>
+            <td>سهولة التعديل والصيانة</td>
+        </tr>
+    </table>
+</section>
+
+<section id="challenges">
+    <h2>التحديات التي تواجه استخدام CSS</h2>
+
+    <p>
+        على الرغم من أهمية لغة CSS في تصميم المواقع، فإن هناك بعض
+        التحديات التي قد تواجه المطورين، ومنها:
+    </p>
+
+    <ul>
+        <li>الحاجة إلى تنظيم أكواد التنسيق لتسهيل صيانتها.</li>
+        <li>تجنب تكرار الأكواد غير المستخدمة.</li>
+        <li>ضمان ظهور التصميم بشكل مناسب على مختلف الأجهزة.</li>
+        <li>الحاجة إلى ضغط الملفات لتحسين سرعة تحميل الصفحة.</li>
+        <li>استخدام التأثيرات الحركية باعتدال.</li>
+    </ul>
+</section>
+
+<section id="conclusion">
+    <h2>الخاتمة والنتائج</h2>
+
+    <p>
+        خلص البحث إلى أن لغة CSS أصبحت ركيزة أساسية في تصميم المواقع
+        وتحسين تجربة المستخدم.
+    </p>
+
+    <p>
+        كما أن استخدام تقنيات مثل Flexbox وCSS Grid والتصميم المتجاوب
+        يساعد على إنشاء صفحات ويب جذابة ومنظمة وسهلة الاستخدام.
+    </p>
+</section>
+
+<section id="references">
+    <h2>المراجع والمصادر</h2>
+
+    <ul>
+        <li>HTML and CSS: Design and Build Websites - Jon Duckett.</li>
+        <li>CSS: The Definitive Guide - Eric A. Meyer.</li>
+        <li>W3Schools - CSS Tutorial.</li>
+        <li>MDN Web Docs - CSS.</li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <p>إعداد الطالبة: ريم محمد عبد الفتاح سليمان عبد الحافظ</p>
+    <p>الرقم الجامعي: 2500607</p>
+    <p>تحت إشراف: د. مها زغلول</p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script>
+function welcomeMessage() {
+    alert("أهلاً بك في موقع بحث لغة CSS");
+}
+
+function changeBackground() {
+    document.body.classList.toggle("dark");
+}
+
+function toggleSection() {
+    var research = document.getElementById("research");
+
+    if (research.style.display === "none") {
+        research.style.display = "block";
+    } else {
+        research.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
